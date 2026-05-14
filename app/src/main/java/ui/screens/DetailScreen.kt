@@ -78,7 +78,7 @@ fun DetailScreen(albumId: String, onBackClick: () -> Unit) {
                     .fillMaxSize()
                     .padding(paddingValues)
             ) {
-                // Header image with scrim
+                // Imagen
                 item {
                     Box(
                         modifier = Modifier
@@ -93,7 +93,7 @@ fun DetailScreen(albumId: String, onBackClick: () -> Unit) {
                             contentScale = ContentScale.Crop,
                             modifier = Modifier.fillMaxSize()
                         )
-                        // Purple gradient scrim
+                        // degradado
                         Box(
                             modifier = Modifier
                                 .fillMaxSize()
@@ -106,7 +106,7 @@ fun DetailScreen(albumId: String, onBackClick: () -> Unit) {
                                     )
                                 )
                         )
-                        // Back and favorite buttons
+                        // boton de favorito y boton de regreso
                         Row(
                             modifier = Modifier
                                 .fillMaxWidth()
@@ -129,7 +129,7 @@ fun DetailScreen(albumId: String, onBackClick: () -> Unit) {
                                 )
                             }
                         }
-                        // Title, artist and action buttons
+
                         Column(
                             modifier = Modifier
                                 .align(Alignment.BottomStart)
@@ -148,7 +148,7 @@ fun DetailScreen(albumId: String, onBackClick: () -> Unit) {
                             )
                             Spacer(modifier = Modifier.height(16.dp))
                             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                                // Play button (filled)
+
                                 Box(
                                     modifier = Modifier
                                         .size(44.dp)
@@ -162,7 +162,7 @@ fun DetailScreen(albumId: String, onBackClick: () -> Unit) {
                                         modifier = Modifier.size(26.dp)
                                     )
                                 }
-                                // Shuffle button (outlined)
+
                                 Box(
                                     modifier = Modifier
                                         .size(44.dp)
@@ -171,7 +171,7 @@ fun DetailScreen(albumId: String, onBackClick: () -> Unit) {
                                 ) {
                                     Icon(
                                         imageVector = Icons.Default.PlayArrow,
-                                        contentDescription = "Shuffle",
+                                        contentDescription = "Boton",
                                         tint = Color.Black,
                                         modifier = Modifier.size(24.dp)
                                     )
@@ -181,7 +181,6 @@ fun DetailScreen(albumId: String, onBackClick: () -> Unit) {
                     }
                 }
 
-                // About this album card
                 item {
                     Spacer(modifier = Modifier.height(16.dp))
                     Card(
@@ -209,7 +208,7 @@ fun DetailScreen(albumId: String, onBackClick: () -> Unit) {
                     }
                 }
 
-                // Artist chip
+                // artista
                 item {
                     Spacer(modifier = Modifier.height(12.dp))
                     Row(
@@ -240,7 +239,7 @@ fun DetailScreen(albumId: String, onBackClick: () -> Unit) {
                     Spacer(modifier = Modifier.height(16.dp))
                 }
 
-                // 10 fictional tracks
+                // tracks
                 items(10) { index ->
                     val trackNumber = index + 1
                     Card(
