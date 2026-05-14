@@ -10,7 +10,7 @@ val Purple40 = Color(0xFF6650a4)
 val PurpleGrey40 = Color(0xFF625b71)
 val Pink40 = Color(0xFF7D5260)
 
-// App custom colors
+
 val AppPurple = Color(0xFF9348FA)
 val AppPurpleLight = Color(0xFF9B7DC8)
 val AppPurpleDark = Color(0xFF7418D2)
