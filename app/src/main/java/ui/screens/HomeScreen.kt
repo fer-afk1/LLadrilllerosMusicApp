@@ -90,7 +90,7 @@ fun HomeScreen(onAlbumClick: (String) -> Unit) {
                                 fontSize = 14.sp
                             )
                             Text(
-                                text = "Juan Frausto",
+                                text = "Litza Ladrilleros",
                                 color = Color.White,
                                 fontWeight = FontWeight.Bold,
                                 fontSize = 24.sp
@@ -106,7 +106,7 @@ fun HomeScreen(onAlbumClick: (String) -> Unit) {
                 }
             }
 
-            // Titulo de albums
+            // titulo de los albums
             item {
                 Spacer(modifier = Modifier.height(20.dp))
                 Row(
@@ -131,7 +131,7 @@ fun HomeScreen(onAlbumClick: (String) -> Unit) {
                 }
             }
 
-            // Albums
+            // albums
             item {
                 when {
                     isLoading -> {

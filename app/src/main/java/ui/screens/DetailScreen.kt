@@ -78,7 +78,7 @@ fun DetailScreen(albumId: String, onBackClick: () -> Unit) {
                     .fillMaxSize()
                     .padding(paddingValues)
             ) {
-                // Imagen
+                // imagen
                 item {
                     Box(
                         modifier = Modifier

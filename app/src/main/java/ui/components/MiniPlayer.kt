@@ -77,7 +77,7 @@ fun MiniPlayer(album: Album?) {
                 Icon(
                     imageVector = if (isPlaying) Icons.Default.PlayArrow else Icons.Default.PlayArrow,
                     contentDescription = if (isPlaying) "Pause" else "Play",
-                    tint = AppDark,
+                    tint = Color.Black,
                     modifier = Modifier.size(30.dp)
                 )
             }
